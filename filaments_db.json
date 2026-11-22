@@ -28761,7 +28761,8 @@
                 "retractionDistance": 0.8,
                 "retractionSpeed": 50
             }
-        }
+        },
+        "params": null
     },
     {
         "brand": "Anycubic",
@@ -28775,6 +28776,134 @@
             "Ace Pro acc",
             "For FDM Series",
             "Google feed"
+        ],
+        "profiles": {
+            "Default": {
+                "printTemp": 250,
+                "bedTemp": 100,
+                "fanSpeed": 100,
+                "retractionDistance": 1.0,
+                "retractionSpeed": 40
+            },
+            "Fast / Draft (0.28mm)": {
+                "printTemp": 255,
+                "bedTemp": 100,
+                "fanSpeed": 100,
+                "retractionDistance": 1.2,
+                "retractionSpeed": 45
+            },
+            "Fine Detail (0.12mm)": {
+                "printTemp": 245,
+                "bedTemp": 100,
+                "fanSpeed": 100,
+                "retractionDistance": 0.8,
+                "retractionSpeed": 35
+            },
+            "Bambu Lab X1C / P1S": {
+                "printTemp": 260,
+                "bedTemp": 100,
+                "fanSpeed": 100,
+                "retractionDistance": 0.8,
+                "retractionSpeed": 50
+            }
+        },
+        "params": null
+    },
+    {
+        "brand": "Polymaker",
+        "name": "Polymaker™ G-Flex PETG",
+        "material": "PETG",
+        "image": "images/filaments/polymaker_polymaker_g_flex_petg.png",
+        "description": "Easy to print, hard to break Polymaker™ G-Flex PETG is a highly durable, elastic PETG that combines PETG’s printing ease and shape retention with TPU’s elasticity and impact absorption. Designed for everyday creations and long-term use, it brings toughness, fine detail, and added flexibility to functional parts, articulated models, props, cosplay accessories, and RC or drone parts.",
+        "color": "#808080",
+        "colorName": "Grey",
+        "tags": [
+            "Polymaker",
+            "polymakerpetg"
+        ],
+        "profiles": {
+            "Default": {
+                "printTemp": 240,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 1.0,
+                "retractionSpeed": 40
+            },
+            "Fast / Draft (0.28mm)": {
+                "printTemp": 245,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 1.2,
+                "retractionSpeed": 45
+            },
+            "Fine Detail (0.12mm)": {
+                "printTemp": 235,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 0.8,
+                "retractionSpeed": 35
+            },
+            "Bambu Lab X1C / P1S": {
+                "printTemp": 250,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 0.8,
+                "retractionSpeed": 50
+            }
+        }
+    },
+    {
+        "brand": "Polymaker",
+        "name": "Polymaker™ PETG Translucent",
+        "material": "PETG",
+        "image": "images/filaments/polymaker_polymaker_petg_translucent.png",
+        "description": "Speed Up, Stay Clear Polymaker™ PETG Translucent brings clear, light-transmitting color to high-speed printing. Combining clarity at 200 mm/s , heat stability for LED lighting projects, and 11 color options , it is made for lamps, displays, and functional parts that look as good as they work. Clear at speed, up to 200 mm/s Print faster while preserving the clear appearance your design needs.",
+        "color": "#808080",
+        "colorName": "Grey",
+        "tags": [
+            "PETG"
+        ],
+        "profiles": {
+            "Default": {
+                "printTemp": 240,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 1.0,
+                "retractionSpeed": 40
+            },
+            "Fast / Draft (0.28mm)": {
+                "printTemp": 245,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 1.2,
+                "retractionSpeed": 45
+            },
+            "Fine Detail (0.12mm)": {
+                "printTemp": 235,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 0.8,
+                "retractionSpeed": 35
+            },
+            "Bambu Lab X1C / P1S": {
+                "printTemp": 250,
+                "bedTemp": 80,
+                "fanSpeed": 100,
+                "retractionDistance": 0.8,
+                "retractionSpeed": 50
+            }
+        }
+    },
+    {
+        "brand": "Polymaker",
+        "name": "Polymaker™ TPU95 Matte",
+        "material": "TPU",
+        "image": "images/filaments/polymaker_polymaker_tpu95_matte.png",
+        "description": "Easy to Print. Flexible with a More Refined Finish. Polymaker™ TPU95 Matte brings together three essentials for flexible 3D printing: approachable printing, true 95A flexibility, and a refined matte finish. Designed for functional parts and creative projects alike, it combines flexibility with shape recovery and structural stability, while its low-gloss surface gives finished prints a more polished, less plasticky appearance.",
+        "color": "#808080",
+        "colorName": "Grey",
+        "tags": [
+            "TPU"
         ],
         "profiles": {
             "Default": {
