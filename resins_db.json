@@ -508,7 +508,7 @@
         "name": "Standard Resin V2",
         "image": "images/resins/anycubic_standard_resin_v2.jpg",
         "type": "Standard",
-        "description": "Main Features Models Display Resin Parameters Resin Color Anycubic Standard Resin V2 Main Features High Strength & High Toughness Based on the classic Anycubic standard resin, the Anycubic standard resin V2 further enhances toughness, boasting an increase of 93% in elongation at break. The finished models are resistant to impact, durable, and less prone to breaking, while still maintaining a certain degree of flexibility.",
+        "description": "Standard Resin V2",
         "color": "#808080",
         "colorName": "Grey",
         "tags": [
@@ -1012,7 +1012,7 @@
         "name": "High Clear Resin",
         "image": "images/resins/anycubic_high_clear_resin.jpg",
         "type": "Transparent",
-        "description": "Product Description Anycubic High Clear Resin User Guideline > > Highly Transparent and Long-lasting Clarity Anycubic High Clear Resin brings the prints the features of high transparency and long-lasting clarity that exceed most other resins in the market. Smooth & Fine Surface Finish It offers the parts with a detailed and stunning surface. In order to get a polished look, it's recommended that apply coats of Anycubic High Clear Resin or vanish on the surface before curing.",
+        "description": "High Clear Resin",
         "color": "#e5e7eb",
         "colorName": "Clear",
         "tags": [
@@ -3537,7 +3537,7 @@
         "name": "Siraya Tech Blu - Tough Resin",
         "image": "images/resins/siraya_tech_siraya_tech_blu_tough_resin.jpg",
         "type": "Tough",
-        "description": "Blu is a tough engineering resin that has excellent mechanical properties. High hardness and robustness make it suitable for various parts and tool making. It is also bio-compatible as certified under ISO 10993-10. Application: Engineering Prototypes Mechanical Aids Fixtures and Jigs Medical Devices Reach and ROSH Certification:  to view Biocompatible for external skin-safe application under ISO 10993-10 standard, check here to view",
+        "description": "Blu is a tough engineering resin that has excellent mechanical properties. High hardness and robustness make it suitable for various parts and tool making. It is also bio-compatible as certified under ISO 10993-10. Application: Engineering Prototypes Mechanical Aids Fixtures and Jigs Medical Devices REACH and RoHS Certification:  to view Biocompatible for external skin-safe application under ISO 10993-10 standard, check here to view",
         "color": "#808080",
         "colorName": "Grey",
         "tags": [
@@ -3863,7 +3863,7 @@
         "name": "Siraya Tech Cast - Castable resin",
         "image": "images/resins/siraya_tech_siraya_tech_cast_castable_resin.jpg",
         "type": "Castable",
-        "description": "Are you looking for an affordable quality 3D printing castable resin for? Introducing Cast, a high-resolution, easy to print castable resin by Siraya Tech. Cast - Castable Resin Key Features: Easy burning ensures clean and efficient burnout for optimal results High resolution and ease of printing deliver detailed and accurate results Ideal for jewelry making, dental applications, and small metal parts.",
+        "description": "Are you looking for an affordable quality 3D printing castable resin? Introducing Cast, a high-resolution, easy to print castable resin by Siraya Tech. Cast - Castable Resin Key Features: Easy burning ensures clean and efficient burnout for optimal results High resolution and ease of printing deliver detailed and accurate results Ideal for jewelry making, dental applications, and small metal parts.",
         "color": "#808080",
         "colorName": "Grey",
         "tags": [
