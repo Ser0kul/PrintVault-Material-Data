@@ -10081,5 +10081,237 @@
             }
         },
         "params": null
+    },
+    {
+        "brand": "Siraya Tech",
+        "name": "Rebound 55A - Fast-Rebound 3D Printing Resin",
+        "image": "images/resins/siraya_tech_rebound_55a_fast_rebound_3d_printing_resin.jpg",
+        "type": "Standard",
+        "description": "Fast-Rebounding & Flexible – Designed for quick shape recovery and impact absorption. 55A Shore Hardness – Softer than Tenacious Flex, with excellent elasticity. Broad Compatibility – Works with most 405nm LCD and DLP 3D printers. Professional Black Finish – Ideal for both prototyping and functional parts.",
+        "color": "#808080",
+        "colorName": "Grey",
+        "tags": [
+            "Standard"
+        ],
+        "profiles": {
+            "Default": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 5,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 5,
+                "liftSpeed1": 60,
+                "retractSpeed1": 150
+            },
+            "Anycubic Photon Mono X": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.0,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Anycubic Photon M3 Plus": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 1.8,
+                "bottomExposure": 20,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Mars 3": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Saturn 2": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.2,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Phrozen Sonic Mighty 8K": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.1,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Creality Halot Mage": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.3,
+                "bottomExposure": 28,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            }
+        }
+    },
+    {
+        "brand": "Siraya Tech",
+        "name": "Tenacious - 65D Flexible resin",
+        "image": "images/resins/siraya_tech_tenacious_65d_flexible_resin.jpg",
+        "type": "TPU",
+        "description": "Tenacious - Flexible Resin Key Features: Highly versatile and durable 3D printing resin that offers excellent impact resistance, flexibility, and toughness. Has a high polymer content, which contributes to its outstanding mechanical properties and adds significant toughness and durability to a part. Thin objects printed in Tenacious can be bent 180 degrees without shattering, while thicker objects show great strength and resilience, especially when printed thick.",
+        "color": "#808080",
+        "colorName": "Grey",
+        "tags": [
+            "Clear Resin",
+            "Engineering resin"
+        ],
+        "profiles": {
+            "Default": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 5,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 5,
+                "liftSpeed1": 60,
+                "retractSpeed1": 150
+            },
+            "Anycubic Photon Mono X": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.0,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Anycubic Photon M3 Plus": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 1.8,
+                "bottomExposure": 20,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Mars 3": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Saturn 2": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.2,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Phrozen Sonic Mighty 8K": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.1,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Creality Halot Mage": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.3,
+                "bottomExposure": 28,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            }
+        }
+    },
+    {
+        "brand": "Siraya Tech",
+        "name": "Tenacious Flex Black - 70A Flexible resin",
+        "image": "images/resins/siraya_tech_tenacious_flex_black_70a_flexible_resin.jpg",
+        "type": "TPU",
+        "description": "Tenacious - Flexible Resin Key Features: Flexible 70A Hardness Resin Faster Rebound Soft, Rubber-Like Elastomer Resin Higher Impact Resistance Higher Toughness Suitable as an additive Application: Impact-resistant engineering applications Flexible functional parts O-rings and gaskets Blend with other resins to improve performance",
+        "color": "#000000",
+        "colorName": "Black",
+        "tags": [
+            "Engineering resin"
+        ],
+        "profiles": {
+            "Default": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 5,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 5,
+                "liftSpeed1": 60,
+                "retractSpeed1": 150
+            },
+            "Anycubic Photon Mono X": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.0,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Anycubic Photon M3 Plus": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 1.8,
+                "bottomExposure": 20,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Mars 3": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Saturn 2": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.2,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Phrozen Sonic Mighty 8K": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.1,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Creality Halot Mage": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.3,
+                "bottomExposure": 28,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            }
+        }
     }
 ]

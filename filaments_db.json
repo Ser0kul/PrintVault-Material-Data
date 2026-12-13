@@ -23373,7 +23373,7 @@
         "name": "Rapid PLA Plus 5 kg Spool",
         "material": "PLA+",
         "image": "images/filaments/elegoo_rapid_pla_plus_5_kg_spool.jpg",
-        "description": "【 High-Speed Printing】With enhanced fluidity, our RAPID PLA+ filament melts rapidly and flows smoothly, allowing for a fast printing speed of up to 600mm/s. This feature ensures that you can complete your printing projects quickly without compromising on quality. 【Enhanced Strength & Toughness】ELEGOO RAPID PLA+ filament features high flexural modulus and elongation at break, which makes it resistant to brittleness and cracking.",
+        "description": "Elegoo Rapid PLA Plus prints at speeds up to 600 mm/s with enhanced toughness for rapid prototyping, large models, and high-volume production. The 5 kg spool supports longer print runs with fewer spool changes and less downtime.",
         "color": "#808080",
         "colorName": "Grey",
         "tags": [
@@ -28893,7 +28893,8 @@
                 "retractionDistance": 0.8,
                 "retractionSpeed": 50
             }
-        }
+        },
+        "params": null
     },
     {
         "brand": "Polymaker",
@@ -29021,6 +29022,7 @@
                 "retractionDistance": 0.8,
                 "retractionSpeed": 50
             }
-        }
+        },
+        "params": null
     }
 ]
