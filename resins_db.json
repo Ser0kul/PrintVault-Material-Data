@@ -10157,7 +10157,8 @@
                 "liftSpeed1": 65,
                 "retractSpeed1": 180
             }
-        }
+        },
+        "params": null
     },
     {
         "brand": "Siraya Tech",
@@ -10235,7 +10236,8 @@
                 "liftSpeed1": 65,
                 "retractSpeed1": 180
             }
-        }
+        },
+        "params": null
     },
     {
         "brand": "Siraya Tech",
@@ -10247,6 +10249,164 @@
         "colorName": "Black",
         "tags": [
             "Engineering resin"
+        ],
+        "profiles": {
+            "Default": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 5,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 5,
+                "liftSpeed1": 60,
+                "retractSpeed1": 150
+            },
+            "Anycubic Photon Mono X": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.0,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Anycubic Photon M3 Plus": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 1.8,
+                "bottomExposure": 20,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Mars 3": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Saturn 2": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.2,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Phrozen Sonic Mighty 8K": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.1,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Creality Halot Mage": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.3,
+                "bottomExposure": 28,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            }
+        },
+        "params": null
+    },
+    {
+        "brand": "Siraya Tech",
+        "name": "Siraya Tech Craft Ultra Clear Resin",
+        "image": "images/resins/siraya_tech_siraya_tech_craft_ultra_clear_resin.jpg",
+        "type": "Transparent",
+        "description": "Resist Yellowing - Siraya Tech Craft Ultra Clear is designed for projects that require high clarity, non-yellowing prints. It has a very strong resistance to yellow while still easy enough to print and process. It is still important not to over cure in the post-curing to avoid yellow and for clarity, it is important to apply a clear coating. Contact for processing tips.",
+        "color": "#e5e7eb",
+        "colorName": "Clear",
+        "tags": [
+            "Clear Resin",
+            "Miniature resin"
+        ],
+        "profiles": {
+            "Default": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 5,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 5,
+                "liftSpeed1": 60,
+                "retractSpeed1": 150
+            },
+            "Anycubic Photon Mono X": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.0,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Anycubic Photon M3 Plus": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 1.8,
+                "bottomExposure": 20,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Mars 3": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.5,
+                "bottomExposure": 30,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Elegoo Saturn 2": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.2,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Phrozen Sonic Mighty 8K": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.1,
+                "bottomExposure": 25,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            },
+            "Creality Halot Mage": {
+                "layerHeight": 0.05,
+                "bottomLayerCount": 6,
+                "exposureTime": 2.3,
+                "bottomExposure": 28,
+                "liftDistance1": 6,
+                "liftSpeed1": 65,
+                "retractSpeed1": 180
+            }
+        }
+    },
+    {
+        "brand": "Siraya Tech",
+        "name": "Siraya Tech Resolve UV Resin Cleaner",
+        "image": "images/resins/siraya_tech_siraya_tech_resolve_uv_resin_cleaner.png",
+        "type": "Standard",
+        "description": "Powerful Cleaning. Longer Bath Life. Siraya Tech Resolve is a high-performance, alcohol-free resin cleaner designed to dissolve uncured resin rather than simply loosen it. Superior Cleaning Power: Designed to outperform IPA on hard-to-clean, high-viscosity resins. Dissolve-to-Clean Technology: Dissolves uncured resin instead of simply dispersing it. 3× Resin Cleaning Capacity: Handles approximately three times as much resin as an equivalent amount of IPA before replacement.",
+        "color": "#808080",
+        "colorName": "Grey",
+        "tags": [
+            "3dprinting resin cleaning",
+            "Resin wash",
+            "UV Resin cleaner"
         ],
         "profiles": {
             "Default": {
